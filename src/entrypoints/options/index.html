@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Metabase Times — Settings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="options-page">
+      <h1>Metabase Times</h1>
+      <p class="subtitle">Settings</p>
+      <div id="status" class="hidden"></div>
+      <form id="options-form">
+        <div class="form-group">
+          <label for="github-token">GitHub personal access token</label>
+          <input
+            type="password"
+            id="github-token"
+            autocomplete="off"
+            placeholder="ghp_… or github_pat_…"
+          />
+          <p class="hint">
+            Read-only access to your repositories. Fine-grained PAT recommended.
+          </p>
+        </div>
+        <div class="form-group">
+          <label for="openai-key">OpenAI API key</label>
+          <input
+            type="password"
+            id="openai-key"
+            autocomplete="off"
+            placeholder="sk-…"
+          />
+        </div>
+        <div class="form-group">
+          <label for="openai-model">OpenAI model</label>
+          <input type="text" id="openai-model" value="gpt-4o-mini" />
+        </div>
+        <div class="form-group">
+          <label for="timezone">Timezone (IANA)</label>
+          <input
+            type="text"
+            id="timezone"
+            placeholder="America/Los_Angeles"
+          />
+          <p class="hint">Used for "yesterday" when opening the newspaper.</p>
+        </div>
+        <div class="form-group">
+          <label for="repos">Repositories (one per line)</label>
+          <textarea
+            id="repos"
+            placeholder="metabase/metabase&#10;metabase/metabase-enterprise"
+          ></textarea>
+        </div>
+        <div class="form-group checkbox">
+          <input type="checkbox" id="exclude-bots" checked />
+          <label for="exclude-bots">Exclude bot authors (Dependabot, etc.)</label>
+        </div>
+        <button type="submit" class="btn btn-primary">Save settings</button>
+      </form>
+    </div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

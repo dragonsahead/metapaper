@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Metabase Times</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page" id="app">
+      <header class="masthead">
+        <div class="masthead-top">
+          <div>
+            <h1 class="masthead-title">Metabase Times</h1>
+            <p class="masthead-tagline">Yesterday on GitHub</p>
+          </div>
+          <div class="masthead-controls">
+            <label for="edition-date">Edition</label>
+            <input type="date" id="edition-date" />
+            <button type="button" class="btn btn-primary" id="build-btn">
+              Build edition
+            </button>
+            <button type="button" class="btn btn-secondary" id="options-btn">
+              Settings
+            </button>
+          </div>
+        </div>
+        <div class="search-bar">
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Search all editions…"
+            autocomplete="off"
+          />
+        </div>
+      </header>
+
+      <div id="progress" class="progress-strip hidden" role="status"></div>
+      <div id="error" class="error-state hidden"></div>
+      <div id="search-panel" class="hidden"></div>
+      <div id="edition-panel">
+        <div id="hero"></div>
+        <div id="edition-header"></div>
+        <div id="edition-body"></div>
+      </div>
+
+      <footer class="site-footer">
+        <p>
+          Metabase Times is an internal digest tool inspired by
+          <a href="https://www.metabase.com" target="_blank" rel="noopener"
+            >metabase.com</a
+          >
+          styling — not official Metabase editorial content.
+        </p>
+      </footer>
+    </div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

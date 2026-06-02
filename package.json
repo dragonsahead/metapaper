@@ -1,0 +1,23 @@
+{
+  "name": "metabase-times",
+  "version": "1.0.0",
+  "description": "Daily GitHub digest newspaper — Metabase Times",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "compile": "tsc --noEmit",
+    "postinstall": "node scripts/generate-icons.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.320",
+    "@types/webextension-polyfill": "^0.12.3",
+    "typescript": "^5.8.3",
+    "wxt": "^0.20.7"
+  },
+  "dependencies": {
+    "webextension-polyfill": "^0.12.0"
+  }
+}
